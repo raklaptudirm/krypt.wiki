@@ -62,3 +62,7 @@ Logged in.
 > sche
 ```
 This automatically performs Health checks for every password and prints out the weak or leaked ones.
+# 4. Implementation:
+Another important aspect of security is the *implementation* of the algorithms. However secure the method, bad implementation can lead to an oversight which could expose weaknesses and could be a victim of attacks that takes advantage of a bad implementation of an algorithm.
+
+Keeping this in mind, Krypt uses the `cryto` module of `node.js` for the algorithms, while the `Encrypt.js` file contains wrapper functions for the easy use of the algorithms.
