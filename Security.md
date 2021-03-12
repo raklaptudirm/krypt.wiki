@@ -31,7 +31,7 @@ if (input_hash === checksum) {
 # 2. Password Encryption:
 Remember the `key` which we generate on login? It is time to use it.
 
-For encrypting passwords, Krypt uses the NIST standard [AES or Rijndael Encryption Algorithm](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). It is a world-class algorithm and deemed suitable for protecting U.S. Government'sTop-secret` level information.
+For encrypting passwords, Krypt uses the NIST standard [AES or Rijndael Encryption Algorithm](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). It is a world-class algorithm and deemed suitable for protecting U.S. Government's `Top-secret` level information.
 
 The algorithm requires 3 inputs: `text`, [`iv`](https://en.wikipedia.org/wiki/Initialization_vector) and `key`.
 
@@ -51,7 +51,7 @@ Users are sometimes lazy and give their accounts easy passwords like `123456`, `
 
 The Password heath checking has two parts:
 - Strength check: Krypt uses an inbuilt algorithm to check how easily a password can be broken and rates it as `WEAK`, `MEDIUM`, or `STRONG`.
-- Leak check: Krypt uses the [Have I Been Pawned](https://haveibeenpwned.com/Passwords) service to check if your password has been leaked.
+- Leak check: Krypt uses the [Have I Been Pwned](https://haveibeenpwned.com/Passwords) service to check if your password has been leaked.
 
 The security check can be performed by the `sche` command after login:
 ```
