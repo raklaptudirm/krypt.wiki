@@ -66,3 +66,7 @@ This automatically performs Health checks for every password and prints out the 
 Another important aspect of security is the *implementation* of the algorithms. However secure the method, bad implementation can lead to an oversight which could expose weaknesses and could be a victim of attacks that takes advantage of a bad implementation of an algorithm.
 
 Keeping this in mind, Krypt uses the `cryto` module of `node.js` for the algorithms, while the `Encrypt.js` file contains wrapper functions for the easy use of the algorithms.
+# Conslusion:
+So, here is why `Krypt` is so secure:
+- It follows all security protocols to keep your data safe.
+- No one except you knows the master password, not even Krypt.
