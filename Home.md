@@ -1,4 +1,12 @@
 Krypt is a secure, versatile, fast. and feature-rich password manager which can be run from your terminal. It applies the latest [security protocols](https://github.com/raklaptudirm/Krypt/wiki/Security) to keep your passwords secure. Installing is as easy as cloning the repo and installing the script globally.
+# Enable 2 factor Authentication:
+```
+> set 2fa
+```
+Disable:
+```
+> set 2fa dis
+```
 # Commands:
 ## `npass`:
 Create a new password entry.
@@ -62,4 +70,29 @@ Exit the Krypt process.
 Usage:
 ```
 > exit
+```
+## `set`:
+Change a Krypt setting.
+
+Usage:
+```
+> set <setting_name>
+```
+Settings list:
+Name | Commands
+-----|---------
+2fa|`dis`
+## `list`
+List all the stored passwords.
+
+Usage:
+```
+> list
+```
+## `search`:
+Search for a password with a particular name.
+
+Usage:
+```
+> search <keyword>
 ```
