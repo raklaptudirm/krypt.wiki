@@ -1,1 +1,10 @@
 Krypt is a secure, versatile, fast. and feature-rich password manager which can be run from your terminal. It applies the latest [security protocols](https://github.com/raklaptudirm/Krypt/wiki/Security) to keep your passwords secure. Installing is as easy as cloning the repo and installing the script globally.
+# Why Krypt?
+A big question that will come to everyone's mind is that why on earth should they use Krypt out of all the options available out there. The question is of course very natural and will be answered in the following:
+## 1. Security:
+Krypt uses the state-of-art `AES-256` algorithm for encrypting all the user data. When 2-Factor Authentication is enabled, this encryption is repeated twice.
+
+Krypt uses the `PBKDF-2` function with the `SHA-256` Hash algorithm to generate Encryption keys for `AES`. Krypt uses 500000 (Five hundred thousand) iterations of `PBKDF-2` along with a random salt for key derivation. This makes each key derivation function cost 0.5 seconds (a reason why Krypt seems slow while logging in). This proves to be very costly for the attacker and he/she has hardly any chance of breaking your key. For comparison, 1Password, one of the leading password managers of the age, uses only 100000 iterations of `PBKDF-2`, 5 times less than Krypt.
+
+Krypt's security standard makes sure that only people with the master password and, if enabled, the 2nd factor, can only access the passwords. This is why if you forget your password or second factor, there is no "Forgot password" option because Krypt has no idea how to retrieve your passwords without the master password. So, give a master password that you can remember, cause if you forget it, there is no going back. This may be considered as a weak point of Krypt, but actually, it enables only the people with the master password to be able to access the data and also does not inject any unnecessary security flaw.
+## Features:
