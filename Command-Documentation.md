@@ -1,3 +1,4 @@
+# `INCOMPLETE`
 # Global functions:
 These commands are supposed to be run directly from the terminal and not inside a Krypt session.
 ## `krypt version`
