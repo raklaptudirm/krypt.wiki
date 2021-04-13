@@ -86,4 +86,5 @@ Help:
 > help <command>
 ```
 
-For a full list of commands, see [here](https://github.com/raklaptudirm/Krypt/wiki/Command-Documentation)
+- For a full list of commands, see [here](https://github.com/raklaptudirm/Krypt/wiki/Command-Documentation)
+- For a full list of Krypt's features, see [here](https://github.com/raklaptudirm/Krypt/wiki/Features)
