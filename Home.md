@@ -1,6 +1,7 @@
 Krypt is a secure, versatile, fast. and feature-rich password manager which can be run from your terminal. It applies the latest [security protocols](https://github.com/raklaptudirm/Krypt/wiki/Security) to keep your passwords secure. Installing is as easy as cloning the repo and installing the script globally.
 # Why Krypt?
-A big question that will come to everyone's mind is that why on earth should they use Krypt out of all the options available out there. The question is of course very natural and will be answered in the following:
+A big question that will come to everyone's mind is that why on earth should they use Krypt out of all the options available out there. The question is of course very natural and will be answered in the following. A full list of Krypt's features can be found [here](https://github.com/raklaptudirm/Krypt/wiki/Features).
+
 ## 1. Security:
 Krypt uses the state-of-art `AES-256` algorithm for encrypting all the user data. When 2-Factor Authentication is enabled, this encryption is repeated twice.
 
