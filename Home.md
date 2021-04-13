@@ -8,7 +8,7 @@ Krypt uses the `PBKDF-2` function with the `SHA-256` Hash algorithm to generate 
 
 Krypt's security standard makes sure that only people with the master password and, if enabled, the 2nd factor, can only access the passwords. This is why if you forget your password or second factor, there is no "Forgot password" option because Krypt has no idea how to retrieve your passwords without the master password. So, give a master password that you can remember, cause if you forget it, there is no going back. This may be considered as a weak point of Krypt, but actually, it enables only the people with the master password to be able to access the data and also does not inject any unnecessary security flaw.
 ## Features:
-![Security check with Krypt](https://github.com/raklaptudirm/ReallyRandomNumbers/blob/main/imgs/Security.png)
+![Security check with Krypt](https://github.com/raklaptudirm/Krypt/blob/main/imgs/security.png)
 
 Krypt has been filled with all the features you will expect and need from a good password manager. Here is a comprehensive list:
 1. Password storage
@@ -23,4 +23,4 @@ Krypt has been filled with all the features you will expect and need from a good
 10. Master password hint
 11. Copy password directly into clipboard without revealing it on-screen
 # Start using Krypt:
-If Krypt's features seem useful to you, and you want to start using it, Krypt has a very well documented [get-started]() guide. Go there to get introduced to the password manager.
+If Krypt's features seem useful to you, and you want to start using it, Krypt has a very well documented [get-started](https://github.com/raklaptudirm/Krypt/wiki/Get-Started) guide. Go there to get introduced to the password manager.
