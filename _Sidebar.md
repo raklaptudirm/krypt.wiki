@@ -1,9 +1,9 @@
-[<kbd>Home</kbd>](https://github.com/raklaptudirm/Krypt/wiki)
+[`Home`](https://github.com/raklaptudirm/Krypt/wiki)
 
-[<kbd>Getting started</kbd>](https://github.com/raklaptudirm/Krypt/wiki/Get-Started)
+[`Getting started`](https://github.com/raklaptudirm/Krypt/wiki/Get-Started)
 
-[<kbd>Command Docs</kbd>](https://github.com/raklaptudirm/Krypt/wiki/Command-Documentation)
+[`Command Docs`](https://github.com/raklaptudirm/Krypt/wiki/Command-Documentation)
 
-[<kbd>Features</kbd>](https://github.com/raklaptudirm/Krypt/wiki/Features)
+[`Features`](https://github.com/raklaptudirm/Krypt/wiki/Features)
 
-[<kbd>Security</kbd>](https://github.com/raklaptudirm/Krypt/wiki/Security)
+[`Security`](https://github.com/raklaptudirm/Krypt/wiki/Security)
