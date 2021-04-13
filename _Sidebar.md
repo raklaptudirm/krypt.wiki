@@ -1,3 +1,5 @@
+<hr>
+
 ### [`Home`](https://github.com/raklaptudirm/Krypt/wiki)
 
 ### [`Getting started`](https://github.com/raklaptudirm/Krypt/wiki/Get-Started)
@@ -7,3 +9,5 @@
 ### [`Features`](https://github.com/raklaptudirm/Krypt/wiki/Features)
 
 ### [`Security`](https://github.com/raklaptudirm/Krypt/wiki/Security)
+
+<hr>
